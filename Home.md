@@ -1,1 +1,1 @@
-Welcome to the trumpet wiki!
+Welcome to the trumpet wiki!.
